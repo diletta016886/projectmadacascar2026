@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dona ora — Un Filo che Unisce</title>
 
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=3" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -16,11 +16,13 @@
     <div class="container header-inner">
       <a href="index.html" class="logo">Un Filo che Unisce</a>
       <nav>
-        <a href="index.html#bambini" data-i18n="nav.bambini">I bambini</a>
-        <a href="chi-siamo.html" data-i18n="nav.chiSiamo">Chi siamo</a>
-        <a href="la-scuola.html" data-i18n="nav.scuola">La scuola</a>
-        <a href="dona.html" data-i18n="nav.dona">Dona ora</a>
-        <a href="index.html#contatti" data-i18n="nav.contatti">Contatti</a>
+        <div class="nav-links">
+          <a href="index.html#bambini" data-i18n="nav.bambini">I bambini</a>
+          <a href="chi-siamo.html" data-i18n="nav.chiSiamo">Chi siamo</a>
+          <a href="la-scuola.html" data-i18n="nav.scuola">La scuola</a>
+          <a href="dona.html" data-i18n="nav.dona">Dona ora</a>
+          <a href="index.html#contatti" data-i18n="nav.contatti">Contatti</a>
+        </div>
         <span class="lang-switch">
           <button class="lang-btn" data-lang="it">IT</button>
           <button class="lang-btn" data-lang="en">EN</button>
@@ -42,39 +44,47 @@
     </div>
   </section>
 
-  <section class="section">
-    <div class="container story-content">
-      <h2 data-i18n="dona.howTitle">Come avviene il pagamento</h2>
-      <p data-i18n="dona.howP1">
-        Le donazioni con importo fisso di 20€ vengono fatte autonomamente tramite <strong>Bonifico bancario diretto</strong> 
-        sul conto delle suore, usando l'IBAN che trovi qui sotto.
-      <p data-i18n="dona.howP2">
-        Se invece preferisci donare un importo libero, puoi farlo!
-        Anche un piccolo aiuto fa la differenza.
-      </p>
-    </div>
-  </section>
-
   <section class="section section-alt">
     <div class="container">
-      <div class="donation-grid">
+      <div class="donation-section-header">
+        <p class="eyebrow" data-i18n="dona.eyebrow">Il tuo contributo</p>
+        <h2 data-i18n="dona.cardsTitle">Come avviene il pagamento</h2>
+        <p class="section-intro" data-i18n="dona.cardsIntro">
+          Le donazioni con importo fisso di 20€ vengono fatte autonomamente tramite <strong>Bonifico bancario diretto</strong> 
+          sul conto delle suore, usando l'IBAN che trovi qui sotto.
+        </p>
+      </div>
 
-        <div class="donation-card">
+      <div class="donation-grid">
+        <div class="donation-card donation-card-primary">
+          <div class="donation-badge donation-badge-primary" data-i18n="dona.card1Badge">Più semplice</div>
           <p class="donation-title" data-i18n="dona.card1Title">Donazione singola</p>
           <p class="donation-amount" data-i18n="dona.card1Amount">20€ <span>importo fisso</span></p>
           <p data-i18n="dona.card1Desc">Doni una volta, questo è quanto ci serve all'anno per ogni bambino per potergli garantire una corretta istruzione e potrai ripetere la donazione l'anno successivo se vuoi continuare.</p>
+          <ul class="donation-points">
+            <li data-i18n="dona.card1Point1">Un gesto chiaro e immediato</li>
+            <li data-i18n="dona.card1Point2">Ideale se vuoi sostenere un bambino in modo costante</li>
+          </ul>
         </div>
 
-        <div class="donation-card">
+        <div class="donation-card donation-card-soft">
+          <div class="donation-badge donation-badge-soft" data-i18n="dona.card3Badge">Libera scelta</div>
           <p class="donation-title" data-i18n="dona.card3Title">Offerta libera</p>
           <p class="donation-amount" data-i18n="dona.card3Amount">Importo <span>a tua scelta</span></p>
           <p data-i18n="dona.card3Desc">Puoi donare qualsiasi cifra direttamente tramite bonifico bancario:</p>
+          <ul class="donation-points">
+            <li data-i18n="dona.card3Point1">Perfetta se preferisci contribuire secondo le tue possibilità</li>
+            <li data-i18n="dona.card3Point2">Ogni importo arriva direttamente alle suore</li>
+          </ul>
         </div>
+
         <div class="iban-box">
-            <p><strong data-i18n="dona.ibanIntestatario">Intestatario:</strong> Maria Manjaka Miandrarivo</p>
-            <p><strong data-i18n="dona.ibanLabel">IBAN:</strong> [IT00 X000 0000 0000 0000 0000 000]</p>
-            <p><strong data-i18n="dona.causaleLabel">Causale:</strong> <span data-i18n="dona.causaleValue">Offerta libera aiuto a distanza</span></p>
-          </div>
+          <p class="iban-box-label" data-i18n="dona.ibanTitle">Dati per il bonifico</p>
+          <p><strong data-i18n="dona.ibanIntestatario">Intestatario:</strong> College Maria Manjaka Miandrarivo</p>
+          <p><strong data-i18n="dona.ibanLabel">IBAN:</strong> MG4600008001200500401187911</p>
+          <p><strong data-i18n="dona.bicLabel">codice BIC / SWIFT:</strong> BFAVMGMG</p>
+          <p><strong data-i18n="dona.causaleLabel">Causale:</strong> <span data-i18n="dona.causaleValue">Offerta libera aiuto a distanza</span></p>
+        </div>
 
       </div>
     </div>
