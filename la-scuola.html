@@ -1,155 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>La scuola — Un Filo che Unisce</title>
-
-  <link rel="stylesheet" href="style.css?v=4" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La scuola · Un Filo che Unisce</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap">
+  <link rel="stylesheet" href="style.css?v=5">
+  <script src="lingue.js?v=3" defer></script>
+  <script src="proposta.js?v=2" defer></script>
 </head>
 <body>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="logo">Un Filo che Unisce</a>
-      <nav>
-        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-links" hidden>
-          <span data-i18n="nav.menu">Menu</span>
-        </button>
-        <div class="nav-links" id="site-links">
-          <a href="index.html#bambini" data-i18n="nav.bambini">I bambini</a>
-          <a href="chi-siamo.html" data-i18n="nav.chiSiamo">Chi siamo</a>
-          <a href="la-scuola.html" data-i18n="nav.scuola">La scuola</a>
-          <a href="dona.html" data-i18n="nav.dona">Dona ora</a>
-          <a href="index.html#contatti" data-i18n="nav.contatti">Contatti</a>
-        </div>
-        <span class="lang-switch">
-          <button class="lang-btn" data-lang="it">IT</button>
-          <button class="lang-btn" data-lang="en">EN</button>
-          <button class="lang-btn" data-lang="fr">FR</button>
-        </span>
+  <header class="header">
+    <div class="wrap nav-row">
+      <a class="brand" href="./">Un Filo che Unisce</a>
+      <nav aria-label="Navigazione principale">
+        <a href="./#sostegno">Come funziona</a>
+        <a href="la-scuola.html" aria-current="page">La scuola</a>
+        <a href="./#contatti">Contatti</a>
+        <a href="chi-siamo.html">Chi siamo</a>
+        <a class="button button-small" href="dona.html">Dona ora <span aria-hidden="true">↗</span></a>
       </nav>
+      <details class="language-picker" hidden>
+        <summary aria-label="Lingua del sito">
+          <span class="language-code" aria-hidden="true">IT</span>
+        </summary>
+        <div class="language-options">
+          <button type="button" lang="it" data-language="it" aria-pressed="true">Italiano</button>
+          <button type="button" lang="en" data-language="en" aria-pressed="false">English</button>
+          <button type="button" lang="fr" data-language="fr" aria-pressed="false">Français</button>
+        </div>
+      </details>
     </div>
   </header>
-
-  <section class="parallax-hero" style="background-image: url('immagini/insiemeschermataprinc.jpg');">
-    <div class="container">
-      <h1 data-i18n="scuola.parallaxTitle">La nostra scuola</h1>
-      <p data-i18n="scuola.parallaxSub"></p>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container story-content">
-      <p data-i18n="scuola.intro">
-        ...in che condizioni si trova la scuola...
-      </p>
-    </div>
-  </section>
-
-  <section class="stats-bar">
-    <div class="container stats-inner">
-      <div class="stat">
-        <p class="stat-number">[120]</p>
-        <p class="stat-label" data-i18n="scuola.statChildren">Bambini seguiti</p>
+  <main>
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <p class="eyebrow">College Maria Manjaka Miandrarivo</p>
+        <h1>La nostra scuola</h1>
+        <p class="lead">Visita gli spazi della scuola attraverso le foto delle aule, della mensa e del cortile.</p>
       </div>
-      <div class="stat">
-        <p class="stat-number">[6]</p>
-        <p class="stat-label" data-i18n="scuola.statClassrooms">Aule</p>
-      </div>
-      <div class="stat">
-        <p class="stat-number">[8]</p>
-        <p class="stat-label" data-i18n="scuola.statTeachers">Insegnanti</p>
-      </div>
+      <figure class="hero-photo"><img src="immagini/scuola.webp" alt="Un gruppo di bambini riuniti alla scuola" fetchpriority="high"></figure>
+    </section>
+    <div class="wrap school-galleries">
+      <section class="school-group"><h2>Le aule</h2>
+        <div class="gallery">
+          <a href="immagini/aula-1.webp" class="photo-link" aria-label="Le aule, foto 1"><img src="immagini/aula-1.webp" alt="Le aule, foto 1" loading="lazy" decoding="async"></a>
+          <a href="immagini/aula-2.webp" class="photo-link" aria-label="Le aule, foto 2"><img src="immagini/aula-2.webp" alt="Le aule, foto 2" loading="lazy" decoding="async"></a>
+          <a href="immagini/aula-3.webp" class="photo-link" aria-label="Le aule, foto 3"><img src="immagini/aula-3.webp" alt="Le aule, foto 3" loading="lazy" decoding="async"></a>
+          <a href="immagini/aula-4.webp" class="photo-link" aria-label="Le aule, foto 4"><img src="immagini/aula-4.webp" alt="Le aule, foto 4" loading="lazy" decoding="async"></a>
+          <a href="immagini/aula-5.webp" class="photo-link" aria-label="Le aule, foto 5"><img src="immagini/aula-5.webp" alt="Le aule, foto 5" loading="lazy" decoding="async"></a>
+          <a href="immagini/aula-6.webp" class="photo-link" aria-label="Le aule, foto 6"><img src="immagini/aula-6.webp" alt="Le aule, foto 6" loading="lazy" decoding="async"></a>
+          <a href="immagini/aula-7.webp" class="photo-link" aria-label="Le aule, foto 7"><img src="immagini/aula-7.webp" alt="Le aule, foto 7" loading="lazy" decoding="async"></a>
+        </div>
+      </section>
+      <section class="school-group"><h2>La mensa e la cucina</h2>
+        <div class="gallery">
+          <a href="immagini/mensa-1.webp" class="photo-link" aria-label="La mensa e la cucina, foto 1"><img src="immagini/mensa-1.webp" alt="La mensa e la cucina, foto 1" loading="lazy" decoding="async"></a>
+          <a href="immagini/mensa-2.webp" class="photo-link" aria-label="La mensa e la cucina, foto 2"><img src="immagini/mensa-2.webp" alt="La mensa e la cucina, foto 2" loading="lazy" decoding="async"></a>
+          <a href="immagini/mensa-3.webp" class="photo-link" aria-label="La mensa e la cucina, foto 3"><img src="immagini/mensa-3.webp" alt="La mensa e la cucina, foto 3" loading="lazy" decoding="async"></a>
+          <a href="immagini/mensa-4.webp" class="photo-link" aria-label="La mensa e la cucina, foto 4"><img src="immagini/mensa-4.webp" alt="La mensa e la cucina, foto 4" loading="lazy" decoding="async"></a>
+          <a href="immagini/mensa-5.webp" class="photo-link" aria-label="La mensa e la cucina, foto 5"><img src="immagini/mensa-5.webp" alt="La mensa e la cucina, foto 5" loading="lazy" decoding="async"></a>
+          <a href="immagini/mensa-6.webp" class="photo-link" aria-label="La mensa e la cucina, foto 6"><img src="immagini/mensa-6.webp" alt="La mensa e la cucina, foto 6" loading="lazy" decoding="async"></a>
+          <a href="immagini/mensa-7.webp" class="photo-link" aria-label="La mensa e la cucina, foto 7"><img src="immagini/mensa-7.webp" alt="La mensa e la cucina, foto 7" loading="lazy" decoding="async"></a>
+          <a href="immagini/mensa-8.webp" class="photo-link" aria-label="La mensa e la cucina, foto 8"><img src="immagini/mensa-8.webp" alt="La mensa e la cucina, foto 8" loading="lazy" decoding="async"></a>
+        </div>
+      </section>
+      <section class="school-group"><h2>Il cortile e gli esterni</h2>
+        <div class="gallery">
+          <a href="immagini/cortile-1.webp" class="photo-link" aria-label="Il cortile e gli esterni, foto 1"><img src="immagini/cortile-1.webp" alt="Il cortile e gli esterni, foto 1" loading="lazy" decoding="async"></a>
+          <a href="immagini/cortile-2.webp" class="photo-link" aria-label="Il cortile e gli esterni, foto 2"><img src="immagini/cortile-2.webp" alt="Il cortile e gli esterni, foto 2" loading="lazy" decoding="async"></a>
+          <a href="immagini/cortile-3.webp" class="photo-link" aria-label="Il cortile e gli esterni, foto 3"><img src="immagini/cortile-3.webp" alt="Il cortile e gli esterni, foto 3" loading="lazy" decoding="async"></a>
+          <a href="immagini/cortile-4.webp" class="photo-link" aria-label="Il cortile e gli esterni, foto 4"><img src="immagini/cortile-4.webp" alt="Il cortile e gli esterni, foto 4" loading="lazy" decoding="async"></a>
+          <a href="immagini/cortile-5.webp" class="photo-link" aria-label="Il cortile e gli esterni, foto 5"><img src="immagini/cortile-5.webp" alt="Il cortile e gli esterni, foto 5" loading="lazy" decoding="async"></a>
+        </div>
+      </section>
+      <section class="school-group"><h2>I servizi</h2>
+        <div class="gallery">
+          <a href="immagini/servizi-1.webp" class="photo-link" aria-label="I servizi, foto 1"><img src="immagini/servizi-1.webp" alt="I servizi, foto 1" loading="lazy" decoding="async"></a>
+          <a href="immagini/servizi-2.webp" class="photo-link" aria-label="I servizi, foto 2"><img src="immagini/servizi-2.webp" alt="I servizi, foto 2" loading="lazy" decoding="async"></a>
+        </div>
+      </section>
+      <dialog class="photo-dialog" aria-label="Foto della scuola">
+        <form method="dialog"><button class="button button-small">Chiudi</button></form>
+        <img alt="">
+      </dialog>
     </div>
-  </section>
-
-  <section class="section section-alt">
-    <div class="container">
-      <h2 data-i18n="scuola.galleryTitle">Uno sguardo alla scuola</h2>
-      <p class="section-intro" data-i18n="scuola.galleryIntro">Scorri per vedere altre foto, clicca per ingrandirle.</p>
-      <div class="gallery-scroll">
-        <img src="immagini/aula1.JPG" alt="Aula della scuola" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/aula2.JPG" alt="Aula della scuola" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/aula3.JPG" alt="Aula della scuola" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/aula4.JPG" alt="Aula della scuola" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/aula5.JPG" alt="Aula della scuola" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/aula6.JPG" alt="Aula della scuola" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/aula7.JPG" alt="Aula della scuola" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/bagno.JPG" alt="bagno" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/bagno2.JPG" alt="bagno" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/cucina.JPG" alt="Cucina" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/cucina2.JPG" alt="Cucina" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/cucina3.JPG" alt="Cucina" class="gallery-thumb" loading="lazy" decoding="async" />
-        
-        <img src="immagini/giardino2.JPG" alt="Cortile della scuola" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/giardino4.JPG" alt="Cortile della scuola" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/giardino6.JPG" alt="Cortile della scuola" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/giardino.JPG" alt="Cortile della scuola" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/outside.JPG" alt="Cortile della scuola" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/salapranzo.JPG" alt="pranzo" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/salapranzo2.JPG" alt="pranzo" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/salapranzo3.JPG" alt="pranzo" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/salapranzo4.JPG" alt="pranzo" class="gallery-thumb" loading="lazy" decoding="async" />
-        <img src="immagini/salapranzo5.JPG" alt="pranzo" class="gallery-thumb" loading="lazy" decoding="async" />
-        
-      </div>
-    </div>
-  </section>
-
-  <div class="section-divider"><span>✦</span></div>
-
-  <section class="section quote-section">
-    <div class="container">
-      <blockquote data-i18n="scuola.quote">
-        “Ogni aula ristrutturata, ogni banco in più, è un passo verso un
-        futuro diverso per questi bambini.”
-      </blockquote>
-      <p class="quote-author" data-i18n="scuola.quoteAuthor">— [Nome Suora], responsabile della scuola</p>
-    </div>
-  </section>
-
-  <div class="lightbox" id="lightbox">
-    <span class="lightbox-close" id="lightbox-close">&times;</span>
-    <img src="" alt="" id="lightbox-img" />
-  </div>
-
-  <footer class="site-footer">
-    <div class="container">
-      <p data-i18n="footer.text">&copy; 2026 Un Filo che Unisce — Missione delle Suore di [Nome Istituto]</p>
-    </div>
-  </footer>
-
-  <script src="translations.js?v=4"></script>
-  <script src="i18n.js?v=4"></script>
-
-  <script>
-    const miniature = document.querySelectorAll('.gallery-thumb');
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.getElementById('lightbox-img');
-    const lightboxClose = document.getElementById('lightbox-close');
-
-    miniature.forEach(function (foto) {
-      foto.addEventListener('click', function () {
-        lightboxImg.src = foto.src;
-        lightboxImg.alt = foto.alt;
-        lightbox.classList.add('attivo');
-      });
-    });
-
-    lightboxClose.addEventListener('click', function () {
-      lightbox.classList.remove('attivo');
-    });
-
-    lightbox.addEventListener('click', function (evento) {
-      if (evento.target === lightbox) {
-        lightbox.classList.remove('attivo');
-      }
-    });
-  </script>
-
+  </main>
+  <footer class="wrap footer"><a href="./" class="brand">Un Filo che Unisce</a></footer>
 </body>
 </html>
