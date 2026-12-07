@@ -1,119 +1,63 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dona ora — Un Filo che Unisce</title>
-
-  <link rel="stylesheet" href="style.css?v=4" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Come donare · Un Filo che Unisce</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap">
+  <link rel="stylesheet" href="style.css?v=5">
+  <script src="lingue.js?v=3" defer></script>
+  <script src="proposta.js?v=2" defer></script>
 </head>
 <body>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="logo">Un Filo che Unisce</a>
-      <nav>
-        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-links" hidden>
-          <span data-i18n="nav.menu">Menu</span>
-        </button>
-        <div class="nav-links" id="site-links">
-          <a href="index.html#bambini" data-i18n="nav.bambini">I bambini</a>
-          <a href="chi-siamo.html" data-i18n="nav.chiSiamo">Chi siamo</a>
-          <a href="la-scuola.html" data-i18n="nav.scuola">La scuola</a>
-          <a href="dona.html" data-i18n="nav.dona">Dona ora</a>
-          <a href="index.html#contatti" data-i18n="nav.contatti">Contatti</a>
-        </div>
-        <span class="lang-switch">
-          <button class="lang-btn" data-lang="it">IT</button>
-          <button class="lang-btn" data-lang="en">EN</button>
-          <button class="lang-btn" data-lang="fr">FR</button>
-        </span>
+  <header class="header">
+    <div class="wrap nav-row">
+      <a class="brand" href="./">Un Filo che Unisce</a>
+      <nav aria-label="Navigazione principale">
+        <a href="./#sostegno">Come funziona</a>
+        <a href="la-scuola.html">La scuola</a>
+        <a href="./#contatti">Contatti</a>
+        <a href="chi-siamo.html">Chi siamo</a>
+        <a class="button button-small" href="dona.html" aria-current="page">Dona ora <span aria-hidden="true">↗</span></a>
       </nav>
+      <details class="language-picker" hidden>
+        <summary aria-label="Lingua del sito">
+          <span class="language-code" aria-hidden="true">IT</span>
+        </summary>
+        <div class="language-options">
+          <button type="button" lang="it" data-language="it" aria-pressed="true">Italiano</button>
+          <button type="button" lang="en" data-language="en" aria-pressed="false">English</button>
+          <button type="button" lang="fr" data-language="fr" aria-pressed="false">Français</button>
+        </div>
+      </details>
     </div>
   </header>
-
-  <section class="hero">
-    <div class="container hero-inner">
-      <p class="eyebrow" data-i18n="dona.eyebrow">Il tuo contributo</p>
-      <h1 data-i18n="dona.title">Come donare</h1>
-      <p class="hero-sub" data-i18n="dona.sub">
-        Scegli la modalità che preferisci: un contributo annuale di 20€
-        oppure un'offerta libera dell'importo
-        che desideri.
-      </p>
+  <main class="wrap section">
+    <div class="donation-intro">
+      <p class="eyebrow">Sostegno a distanza · Madagascar</p>
+      <h1>Come donare</h1>
+      <p class="lead">Puoi sostenere un bambino con 20 € all’anno oppure fare un’offerta libera. Entrambe le opzioni si possono versare tramite bonifico.</p>
     </div>
-  </section>
-
-  <section class="section section-alt">
-    <div class="container">
-      <div class="donation-section-header">
-        <p class="eyebrow" data-i18n="dona.eyebrow">Il tuo contributo</p>
-        <h2 data-i18n="dona.cardsTitle">Come avviene il pagamento</h2>
-        <p class="section-intro" data-i18n="dona.cardsIntro">
-          Le donazioni con importo fisso di 20€ vengono fatte autonomamente tramite <strong>Bonifico bancario diretto</strong> 
-          sul conto delle suore, usando l'IBAN che trovi qui sotto.
-        </p>
+    <div class="donation-layout">
+      <div class="choices">
+        <section class="choice"><h2>Sostegno a distanza</h2><p class="amount">20 € <span>all’anno</span></p><p>Fai un bonifico e, se vuoi continuare il sostegno, ripetilo l’anno successivo.</p></section>
+        <section class="choice"><h2>Offerta libera</h2><p class="amount">Quanto desideri</p><p>Scegli tu l’importo del contributo alla scuola.</p></section>
       </div>
-
-      <div class="donation-grid">
-        <div class="donation-card donation-card-primary">
-          <div class="donation-badge donation-badge-primary" data-i18n="dona.card1Badge">Più semplice</div>
-          <p class="donation-title" data-i18n="dona.card1Title">Donazione singola</p>
-          <p class="donation-amount" data-i18n="dona.card1Amount">20€ <span>importo fisso</span></p>
-          <p data-i18n="dona.card1Desc">Doni una volta, questo è quanto ci serve all'anno per ogni bambino per potergli garantire una corretta istruzione e potrai ripetere la donazione l'anno successivo se vuoi continuare.</p>
-          <ul class="donation-points">
-            <li data-i18n="dona.card1Point1">Un gesto chiaro e immediato</li>
-            <li data-i18n="dona.card1Point2">Ideale se vuoi sostenere un bambino in modo costante</li>
-          </ul>
-        </div>
-
-        <div class="donation-card donation-card-soft">
-          <div class="donation-badge donation-badge-soft" data-i18n="dona.card3Badge">Libera scelta</div>
-          <p class="donation-title" data-i18n="dona.card3Title">Offerta libera</p>
-          <p class="donation-amount" data-i18n="dona.card3Amount">Importo <span>a tua scelta</span></p>
-          <p data-i18n="dona.card3Desc">Puoi donare qualsiasi cifra direttamente tramite bonifico bancario:</p>
-          <ul class="donation-points">
-            <li data-i18n="dona.card3Point1">Perfetta se preferisci contribuire secondo le tue possibilità</li>
-            <li data-i18n="dona.card3Point2">Ogni importo arriva direttamente alle suore</li>
-          </ul>
-        </div>
-
-        <div class="iban-box">
-          <p class="iban-box-label" data-i18n="dona.ibanTitle">Dati per il bonifico</p>
-          <p><strong data-i18n="dona.ibanIntestatario">Intestatario:</strong> College Maria Manjaka Miandrarivo</p>
-          <p><strong data-i18n="dona.ibanLabel">IBAN:</strong> MG4600008001200500401187911</p>
-          <p><strong data-i18n="dona.bicLabel">codice BIC / SWIFT:</strong> BFAVMGMG</p>
-          <p><strong data-i18n="dona.causaleLabel">Causale:</strong> <span data-i18n="dona.causaleValue">Offerta libera aiuto a distanza</span></p>
-        </div>
-
-      </div>
+      <section class="transfer">
+        <h2>Dati per il bonifico</h2>
+        <dl>
+          <dt>Intestatario</dt><dd>College Maria Manjaka Miandrarivo</dd>
+          <dt>IBAN</dt><dd id="iban">MG4600008001200500401187911</dd>
+          <dt>BIC / SWIFT</dt><dd>BFAVMGMG</dd>
+          <dt>Causale indicata sul sito</dt><dd>Offerta libera aiuto a distanza</dd>
+        </dl>
+        <button type="button" class="button" id="copy-iban">Copia IBAN</button>
+        <p class="copy-status" role="status"></p>
+      </section>
     </div>
-  </section>
-
-  <section class="section">
-    <div class="container story-content">
-      <p data-i18n="dona.noteP1">
-        Dopo la donazione riceverai una conferma; essendo tramite bonifico bancario, il trasferimento può 
-        richiedere qualche giorno lavorativo prima di essere visibile alle suore.
-      </p>
-      <p data-i18n="dona.noteP2">
-        Hai dubbi su quale opzione scegliere, o sul pagamento?
-        <a href="index.html#contatti">Scrivici</a>, ti aiutiamo volentieri.
-      </p>
-    </div>
-  </section>
-
-  <footer class="site-footer">
-    <div class="container">
-      <p data-i18n="footer.text">&copy; 2026 Un Filo che Unisce — Missione delle Suore di [Nome Istituto]</p>
-    </div>
-  </footer>
-
-  <script src="translations.js?v=4"></script>
-  <script src="i18n.js?v=4"></script>
-
+    <p class="donation-help">Hai dubbi sulla donazione? <a class="text-link" href="./#contatti">Parla con le suore</a>.</p>
+  </main>
+  <footer class="wrap footer"><a href="./" class="brand">Un Filo che Unisce</a></footer>
 </body>
 </html>

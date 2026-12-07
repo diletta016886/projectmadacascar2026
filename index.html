@@ -1,132 +1,96 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Un Filo che Unisce — Adozione a Distanza</title>
-
-  <link rel="stylesheet" href="style.css?v=4" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Un Filo che Unisce · Sostegno a distanza in Madagascar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap">
+  <link rel="stylesheet" href="style.css?v=5">
+  <script src="lingue.js?v=3" defer></script>
+  <script src="proposta.js?v=2" defer></script>
 </head>
 <body>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="logo">Un Filo che Unisce</a>
-      <nav>
-        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-links" hidden>
-          <span data-i18n="nav.menu">Menu</span>
-        </button>
-        <div class="nav-links" id="site-links">
-          <a href="index.html#bambini" data-i18n="nav.bambini">I bambini</a>
-          <a href="chi-siamo.html" data-i18n="nav.chiSiamo">Chi siamo</a>
-          <a href="la-scuola.html" data-i18n="nav.scuola">La scuola</a>
-          <a href="dona.html" data-i18n="nav.dona">Dona ora</a>
-          <a href="index.html#contatti" data-i18n="nav.contatti">Contatti</a>
-        </div>
-        <span class="lang-switch">
-          <button class="lang-btn" data-lang="it">IT</button>
-          <button class="lang-btn" data-lang="en">EN</button>
-          <button class="lang-btn" data-lang="fr">FR</button>
-        </span>
+  <header class="header">
+    <div class="wrap nav-row">
+      <a class="brand" href="./">Un Filo che Unisce</a>
+      <nav aria-label="Navigazione principale">
+        <a href="#sostegno">Come funziona</a>
+        <a href="la-scuola.html">La scuola</a>
+        <a href="#contatti">Contatti</a>
+        <a href="chi-siamo.html">Chi siamo</a>
+        <a class="button button-small" href="dona.html">Dona ora <span aria-hidden="true">↗</span></a>
       </nav>
+      <details class="language-picker" hidden>
+        <summary aria-label="Lingua del sito">
+          <span class="language-code" aria-hidden="true">IT</span>
+        </summary>
+        <div class="language-options">
+          <button type="button" lang="it" data-language="it" aria-pressed="true">Italiano</button>
+          <button type="button" lang="en" data-language="en" aria-pressed="false">English</button>
+          <button type="button" lang="fr" data-language="fr" aria-pressed="false">Français</button>
+        </div>
+      </details>
     </div>
   </header>
-
-  <section class="hero">
-    <div class="container hero-inner">
-      <p class="eyebrow" data-i18n="index.eyebrow">Missione delle Suore di [Nome Istituto]</p>
-      <h1 data-i18n="index.heroTitle">Un piccolo gesto,<br />una vita che cambia.</h1>
-      <p class="hero-sub" data-i18n="index.heroSub">
-        Con 20€ all'anno puoi aiutare a distanza un bambino: garantisci cibo,
-        istruzione, e puoi seguire la sua crescita anno dopo anno
-        insieme alle suore che si prendono cura di lui ogni giorno.
-      </p>
-      <a href="#adotta" class="btn-primary" data-i18n="index.heroBtn">Scopri come aiutare</a>
-    </div>
-  </section>
-
-  <section id="bambini" class="section">
-    <div class="container">
-      <h2 data-i18n="index.bambiniTitle">I bambini che aspettano un sostegno</h2>
-      <p class="section-intro" data-i18n="index.bambiniIntro">
-        ognuno di loro ha una storia diversa e ha bisogno di un piccolo aiuto per crescere
-      </p>
-
-      <div class="children-grid">
-        <article class="child-card">
-          <img src="immagini/stellah.jpg" alt="Foto di Stellah, 7 anni" />
-          <h3>Stellah</h3>
-          <p class="child-age">7 anni</p>
-          <p>...</p>
-        </article>
-
-        <article class="child-card">
-          <img src="https://placehold.co/300x300/2f4a3e/f4ede1?text=Foto" alt="Foto di Kwame, 9 anni" />
-          <h3>Sara</h3>
-          <p class="child-age">9 anni</p>
-          <p>Gioca a calcio...</p>
-        </article>
-
-        <article class="child-card">
-          <img src="https://placehold.co/300x300/2f4a3e/f4ede1?text=Foto" alt="Foto di Noor, 5 anni" />
-          <h3>Sandro</h3>
-          <p class="child-age">5 anni</p>
-          <p>...</p>
-        </article>
+  <main>
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Sostegno a distanza · Madagascar</p>
+        <h1>Un piccolo gesto,<br>una vita <em>che cambia.</em></h1>
+        <p class="lead">Con 20 € all’anno puoi aiutare un bambino a ricevere cibo e istruzione e seguirne la crescita insieme alle suore.</p>
+        <div class="actions">
+          <a class="button" href="dona.html">Sostieni il progetto <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="la-scuola.html">Scopri la scuola <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <section id="adotta" class="section section-alt">
-    <div class="container">
-      <h2 data-i18n="index.adottaTitle">Come funziona l'aiuto a distanza</h2>
-      <ul class="adopt-list">
-        <li data-i18n="index.adottaLi1">Scegli o ti viene affidato un bambino seguito dalle suore</li>
-        <li data-i18n="index.adottaLi2">Doni <strong>20€ all'anno</strong>, oppure un'offerta libera se preferisci</li>
-        <li data-i18n="index.adottaLi3">Ricevi aggiornamenti su come sta crescendo</li>
-        <li data-i18n="index.adottaLi4">Puoi scrivere alle suore per avere notizie dirette</li>
-      </ul>
-      <a href="dona.html" class="btn-primary" data-i18n="index.donaBtn">Dona ora</a>
-    </div>
-  </section>
-
-  <section id="contatti" class="section">
-    <div class="container contact-inner">
-      <h2 data-i18n="index.contattiTitle">Parla con le suore</h2>
-      <p class="section-intro" data-i18n="index.contattiIntro">
-        Hai domande sull'adozione o vuoi sapere come sta il tuo bambino?
-        Scrivici, ti risponderemo con affetto.
-      </p>
-      <a href="#" class="btn-primary" data-i18n="index.whatsappBtn" id="whatsappBtn">Scrivi su WhatsApp</a>
-    </div>
-  </section>
-
-  <footer class="site-footer">
-    <div class="container">
-      <p data-i18n="footer.text">&copy; 2026 Un Filo che Unisce — Missione delle Suore di [Nome Istituto]</p>
-    </div>
-  </footer>
-
-  <!-- Il dizionario va incluso PRIMA dello script che lo usa -->
-  <script src="translations.js?v=4"></script>
-  <script src="i18n.js?v=4"></script>
-
-  <script>
-    // Imposta qui il numero nel formato internazionale senza + (es: 39 per Italia)
-    (function(){
-      var btn = document.getElementById('whatsappBtn');
-      if(!btn) return;
-      var phone = '261349586496'; //paese+numero
-      var message = "Buongiorno, vorrei informazioni sull'aiuto a distanza per i bambini. Grazie!";
-      var url = 'https://wa.me/' + phone + '?text=' + encodeURIComponent(message);
-      btn.setAttribute('href', url);
-      btn.setAttribute('target', '_blank');
-      btn.setAttribute('rel', 'noopener');
-    })();
-  </script>
-
+      <figure class="hero-photo">
+        <img src="immagini/scuola.webp" alt="Un gruppo di bambini riuniti alla scuola" fetchpriority="high">
+        <figcaption>College Maria Manjaka Miandrarivo</figcaption>
+      </figure>
+    </section>
+    <section id="sostegno" class="steps section">
+      <div class="wrap" id="adotta">
+        <p class="eyebrow">Aiuto a distanza</p>
+        <h2>Come funziona il sostegno</h2>
+        <ol class="steps-grid">
+          <li><h3>Inizia il sostegno</h3><p>Puoi scegliere un bambino o lasciare che siano le suore ad affidartene uno.</p></li>
+          <li><h3>Fai il tuo contributo</h3><p>Dona 20 € all’anno oppure scegli un’offerta libera.</p></li>
+          <li><h3>Segui la sua crescita</h3><p>Ricevi aggiornamenti e scrivi alle suore quando vuoi avere notizie.</p></li>
+        </ol>
+        <section class="children" id="bambini">
+          <h2>I bambini che aspettano un sostegno</h2>
+          <div class="children-grid">
+            <article class="child-profile">
+              <a href="immagini/stellah.webp" class="photo-link child-photo-link" aria-label="Ingrandisci la foto di Stellah">
+                <img class="child-portrait" src="immagini/stellah.webp" alt="Stellah" loading="lazy" decoding="async">
+                <span class="photo-zoom" aria-hidden="true">↗</span>
+              </a>
+              <div class="child-info"><h3>Stellah</h3><p>7 anni</p></div>
+            </article>
+            <article class="child-profile">
+              <div class="child-portrait child-initial" aria-hidden="true">S</div>
+              <div class="child-info"><h3>Sara</h3><p>9 anni · Gioca a calcio</p></div>
+            </article>
+            <article class="child-profile">
+              <div class="child-portrait child-initial" aria-hidden="true">S</div>
+              <div class="child-info"><h3>Sandro</h3><p>5 anni</p></div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+    <section id="contatti" class="section contact">
+      <div class="wrap contact-row">
+        <div><h2>Parla con le suore</h2><p>Per domande sul progetto, sulle donazioni o sul sostegno a distanza.</p></div>
+        <a class="button button-light" href="https://wa.me/261349586496">Scrivi su WhatsApp <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <dialog class="photo-dialog" aria-label="Foto del profilo ingrandita">
+      <form method="dialog"><button class="button button-small">Chiudi</button></form>
+      <img alt="">
+    </dialog>
+  </main>
+  <footer class="wrap footer"><a href="./" class="brand">Un Filo che Unisce</a></footer>
 </body>
 </html>
