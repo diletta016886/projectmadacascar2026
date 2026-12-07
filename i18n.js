@@ -43,3 +43,27 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 });
+
+// Sui dispositivi più stretti, mostra o nasconde i link senza nascondere le lingue.
+const menuButton = document.querySelector('.nav-toggle');
+const menuLinks = document.getElementById('site-links');
+
+menuButton.hidden = false;
+menuButton.addEventListener('click', function () {
+  const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+  menuButton.setAttribute('aria-expanded', String(!isOpen));
+});
+
+menuLinks.addEventListener('click', function (event) {
+  if (event.target.closest('a')) {
+    menuButton.setAttribute('aria-expanded', 'false');
+  }
+});
+
+document.addEventListener('keydown', function (event) {
+  if (event.key === 'Escape' && menuButton.offsetWidth &&
+      menuButton.getAttribute('aria-expanded') === 'true') {
+    menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.focus();
+  }
+});

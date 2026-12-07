@@ -7,6 +7,7 @@
 const translations = {
 
   it: {
+    "nav.menu": "Menu",
     "nav.bambini": "I bambini",
     "nav.chiSiamo": "Chi siamo",
     "nav.scuola": "La scuola",
@@ -80,6 +81,7 @@ const translations = {
   },
 
   en: {
+    "nav.menu": "Menu",
     "nav.bambini": "The Children",
     "nav.chiSiamo": "About Us",
     "nav.scuola": "The School",
@@ -152,6 +154,7 @@ const translations = {
   },
 
   fr: {
+    "nav.menu": "Menu",
     "nav.bambini": "Les enfants",
     "nav.chiSiamo": "Qui sommes-nous",
     "nav.scuola": "L'école",
